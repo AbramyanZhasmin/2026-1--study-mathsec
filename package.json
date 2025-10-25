@@ -12,6 +12,7 @@
     }
   },
   "devDependencies": {
+    "git-cz": "^4.9.0",
     "standard-changelog": "^7.0.1"
   }
 }
