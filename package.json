@@ -1,14 +1,18 @@
 {
   "name": "mathsec",
-  "version": "5.0.0",
+  "version": "1.0.0",
   "description": "Математические основы защиты информации и информационной безопасности",
   "main": "index.js",
   "repository": "git@github.com:AbramyanZhasmin/2026-1--study-mathsec.git",
   "author": "AbramyanZhasmin <klausm1996@mail.ru>",
   "license": "CC-BY-4.0",
-    "config": {
+  "config": {
     "commitizen": {
-         "path": "cz-conventional-changelog"
+      "path": "cz-conventional-changelog"
     }
-    }
+  },
+  "devDependencies": {
+    "git-cz": "^4.9.0",
+    "standard-changelog": "^7.0.1"
+  }
 }
